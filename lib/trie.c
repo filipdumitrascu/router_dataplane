@@ -1,4 +1,4 @@
-// 323CA Dumitrascu Filip-Teodor
+// Dumitrascu Filip-Teodor
 #include "lib.h"
 #include "trie.h"
 

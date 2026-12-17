@@ -1,4 +1,4 @@
-// 323CA Dumitrascu Filip-Teodor
+// Dumitrascu Filip-Teodor
 #ifndef _SKEL_H_
 #define _SKEL_H_
 
